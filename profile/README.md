@@ -15,12 +15,8 @@
 - [DockerHub](https://hub.docker.com/r/natiqquran/bot)
 - [GitHub Repo](https://github.com/natiq-foundation/bot)
 
-### 3. Quran
-***Frontend***
-- [Natiq quran](https://quran.natiq.net)
-- [GitHub Repo](https://github.com/natiq-foundation/quran-frontend)
+### 3. API
 
-***API***
 - [DevDocs](https://dev.natiq.org)
 - SDK:
   - [NPM Package: @ntq/sdk](https://www.npmjs.com/package/@ntq/sdk)
@@ -31,11 +27,6 @@
 ***Frontend***
 - [Natiq account](https://account.natiq.net)
 - [GitHub Repo](https://github.com/natiq-foundation/account-frontend)
-
-### 5. Control panel
-***Frontend***
-- [Control](https://control.natiq.net)
-- [GitHub Repo](https://github.com/natiq-foundation/natiq-control)
 
 ## Side Projects
 
@@ -57,6 +48,3 @@
   - [@yakad/lib](https://www.npmjs.com/package/@yakad/lib)
   - [@yakad/sync](https://www.npmjs.com/package/@yakad/sync)
 - [Yakad GitHub Repo](https://github.com/natiq-foundation/yakad)
-
-### 2. A Shadcn Repo
-- [GitHub Repo](https://github.com/natiq-foundation/shadcn-registry)
