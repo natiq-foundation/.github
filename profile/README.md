@@ -2,7 +2,7 @@
 
 ![Natiq logo on header](/profile/header.png "Natiq")
 
-**WebApps:** [Natiq intro](https://natiq.net) - [Quran app](https://quran.natiq.net)
+**WebApp:** [Natiq intro](https://natiq.net)
 
 **Links:** [Blog](https://natiq.org) - [DevDocs](https://dev.natiq.org) - [Sponsor](https://sponsor.natiq.org)
 
